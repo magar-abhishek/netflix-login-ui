@@ -66,12 +66,12 @@ class HomePage extends StatelessWidget{
 
                                     enabledBorder: OutlineInputBorder(
                                       borderSide: BorderSide.none,
-                                      borderRadius: BorderRadius.circular(7)
+                                      borderRadius: BorderRadius.circular(8)
                                     ),
 
                                       focusedBorder: OutlineInputBorder(
                                         borderSide: BorderSide.none,
-                                          borderRadius: BorderRadius.circular(7)
+                                          borderRadius: BorderRadius.circular(8)
                                       )
 
                                   ),
@@ -163,7 +163,6 @@ class HomePage extends StatelessWidget{
                                 ],
                               )
                             ],
-
                           ),
                         ),
                       )
@@ -175,7 +174,6 @@ class HomePage extends StatelessWidget{
           ),
         ],
       ),
-
     );
   }
 }
